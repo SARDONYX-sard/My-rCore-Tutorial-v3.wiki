@@ -14,14 +14,14 @@ RISC-V OS written in Rust
 
 - [x] Page table
 
-- [ ] Process
+- [x] Process
 
 ![sample](https://user-images.githubusercontent.com/68905624/189535647-8db48562-5cf9-4225-a2f3-42174ab3e995.gif)
 
-- [ ] File System
+- [x] File System
 
-- [ ] InterProcess Communication and I/O Redirection
+- [x] InterProcess Communication and I/O Redirection
 
-- [ ] Concurrency
+- [x] Concurrency
 
 - [ ] I/O Device Management
